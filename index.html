@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App – Task 05</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decorative Gradients -->
+  <div class="decor decor-square sq1"></div>
+  <div class="decor decor-circle"></div>
+  <div class="decor decor-square sq2"></div>
+  <div class="decor decor-square sq3"></div>
+
+  <main class="container">
+    <header class="top">
+      <h1>Weather App</h1>
+      <blockquote class="comillas">
+        Bringing the sky’s mood to your screen.
+      </blockquote>
+    </header>
+
+    <section class="controls">
+      <form id="searchForm">
+        <input id="cityInput" type="text" placeholder="Enter city (e.g., Tirupati)" aria-label="City" />
+        <button type="submit">Search</button>
+      </form>
+      <button id="locBtn" class="loc">Use My Location</button>
+    </section>
+
+    <section id="status" class="status" aria-live="polite"></section>
+
+    <section id="card" class="card hidden">
+      <div class="card-head">
+        <div>
+          <h2 id="place">—</h2>
+          <p id="updated">Updated —</p>
+        </div>
+        <img id="icon" alt="Weather icon" />
+      </div>
+
+      <div class="metrics">
+        <div class="temp">
+          <span id="temp">--</span><sup>°C</sup>
+        </div>
+        <div class="details">
+          <p id="desc">—</p>
+          <p>Feels like: <strong id="feels">-- °C</strong></p>
+          <p>Humidity: <strong id="hum">--%</strong></p>
+          <p>Wind: <strong id="wind">-- m/s</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>Task-05 • ProDigy Infotech</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
